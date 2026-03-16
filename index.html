@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lendas do Vôlei - Anos 2000</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f2f2f2;
+color:#333;
+}
+
+header{
+background:#0b3d91;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+nav{
+background:#082a63;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+.intro{
+padding:30px;
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:20px;
+}
+
+.card{
+background:white;
+width:270px;
+margin:15px;
+border-radius:12px;
+box-shadow:0 4px 15px rgba(0,0,0,0.2);
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+}
+
+.card h2{
+margin:5px 0;
+}
+
+.pais{
+color:gray;
+font-size:14px;
+}
+
+ul{
+padding-left:18px;
+}
+
+button{
+margin-top:10px;
+padding:10px;
+background:#0b3d91;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#061f4d;
+}
+
+.curiosidade{
+margin-top:10px;
+font-size:14px;
+color:#444;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+@media (max-width:700px){
+.container{
+flex-direction:column;
+align-items:center;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🏐 Lendas do Vôlei dos Anos 2000</h1>
+<p>Os jogadores que marcaram a história do voleibol mundial</p>
+</header>
+
+<nav>
+<a href="#jogadores">Jogadores</a>
+<a href="#sobre">Sobre o Vôlei</a>
+</nav>
+
+<section class="intro">
+<p>
+Os anos 2000 foram uma era de ouro para o voleibol mundial. Seleções como Brasil,
+Rússia, Itália e Sérvia dominaram competições internacionais com atletas
+extraordinários que se tornaram verdadeiras lendas do esporte.
+</p>
+</section>
+
+<section id="jogadores" class="container">
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/79/Giba_2007.jpg">
+
+<div class="card-content">
+
+<h2>Giba</h2>
+<p class="pais">Brasil</p>
+
+<h4>Principais conquistas</h4>
+
+<ul>
+<li>🥇 Ouro Olímpico 2004</li>
+<li>🏆 3 Copas do Mundo</li>
+<li>⭐ Melhor jogador do mundo 2004</li>
+</ul>
+
+<button onclick="mostrar('giba')">Curiosidade</button>
+<p class="curiosidade" id="giba"></p>
+
+</div>
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Serginho_volley.jpg">
+
+<div class="card-content">
+
+<h2>Serginho</h2>
+<p class="pais">Brasil</p>
+
+<h4>Principais conquistas</h4>
+
+<ul>
+<li>🥇 Ouro Olímpico 2004 e 2016</li>
+<li>🏆 Múltiplas Ligas Mundiais</li>
+<li>⭐ Melhor líbero da história</li>
+</ul>
+
+<button onclick="mostrar('serginho')">Curiosidade</button>
+<p class="curiosidade" id="serginho"></p>
+
+</div>
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Ivan_Miljkovic.jpg">
+
+<div class="card-content">
+
+<h2>Ivan Miljković</h2>
+<p class="pais">Sérvia</p>
+
+<h4>Principais conquistas</h4>
+
+<ul>
+<li>🥇 Ouro Olímpico 2000</li>
+<li>🏆 Campeão europeu</li>
+<li>💥 Um dos maiores opostos da história</li>
+</ul>
+
+<button onclick="mostrar('ivan')">Curiosidade</button>
+<p class="curiosidade" id="ivan"></p>
+
+</div>
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Ricardo_Setter.jpg">
+
+<div class="card-content">
+
+<h2>Ricardo Garcia</h2>
+<p class="pais">Brasil</p>
+
+<h4>Principais conquistas</h4>
+
+<ul>
+<li>🥇 Ouro Olímpico 2004</li>
+<li>🏆 Várias Ligas Mundiais</li>
+<li>🎯 Um dos melhores levantadores</li>
+</ul>
+
+<button onclick="mostrar('ricardo')">Curiosidade</button>
+<p class="curiosidade" id="ricardo"></p>
+
+</div>
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Karch_Kiraly.jpg">
+
+<div class="card-content">
+
+<h2>Karch Kiraly</h2>
+<p class="pais">Estados Unidos</p>
+
+<h4>Principais conquistas</h4>
+
+<ul>
+<li>🥇 3 ouros olímpicos</li>
+<li>🏐 Lenda do vôlei de quadra e praia</li>
+<li>👑 Um dos maiores jogadores da história</li>
+</ul>
+
+<button onclick="mostrar('karch')">Curiosidade</button>
+<p class="curiosidade" id="karch"></p>
+
+</div>
+</div>
+
+</section>
+
+
+<section id="sobre" class="intro">
+
+<h2>Sobre o Vôlei</h2>
+
+<p>
+O voleibol é um esporte criado em 1895 nos Estados Unidos e se tornou um dos
+esportes mais populares do mundo. Nos anos 2000, o Brasil dominou o cenário
+internacional com uma geração histórica de jogadores.
+</p>
+
+</section>
+
+
+<footer>
+<p>Site educativo sobre voleibol | Criado em 2026</p>
+</footer>
+
+
+<script>
+
+function mostrar(jogador){
+
+const curiosidades = {
+
+giba:"Giba nasceu em Londrina e superou uma doença grave na infância antes de se tornar campeão olímpico.",
+
+serginho:"Serginho é considerado por muitos especialistas o melhor líbero da história do voleibol.",
+
+ivan:"Miljković ficou famoso por seus ataques extremamente potentes.",
+
+ricardo:"Ricardinho revolucionou a posição de levantador com sua criatividade.",
+
+karch:"Kiraly é o único jogador a ganhar ouro olímpico no vôlei de quadra e de praia."
+};
+
+document.getElementById(jogador).innerText = curiosidades[jogador];
+
+}
+
+</script>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
